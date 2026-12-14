@@ -96,3 +96,9 @@ h1 {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; translate: none; transition: none; }
 }
+
+.grid + .grid { margin-top: calc(60 * var(--u)); }
+
+@media (max-width: 700px) {
+  .grid + .grid { margin-top: 40px; }
+}
